@@ -54,16 +54,16 @@ I'm an **author**, **mentor**, **trainer**, and **tech consultant**. I'm current
 
 ## 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Build interactive maps in Flutter with SVG](https://appwriters.dev/blog/flutter-interactive-svg-maps)
-- [Google generative AI with Flutter using the official Dart SDK](https://appwriters.dev/blog/google-generative-ai-with-flutter)
-- [Dart mixins for everyone](https://appwriters.dev/blog/dart-mixins-for-everyone)
+- [Flutter JNIgen in practice: replacing platform channels in an Android launcher](https://www.appwriters.dev/blog/flutter-jnigen-direct-native-interop-android-launcher)
+- [Upgrading to Flutter 3.50, and the accessibility bugs our tests found](https://www.appwriters.dev/blog/flutter-3-50-upgrade-and-accessibility-tests)
+- [Build interactive maps in Flutter with SVG](https://www.appwriters.dev/blog/flutter-interactive-svg-maps)
+- [Google generative AI with Flutter using the official Dart SDK](https://www.appwriters.dev/blog/google-generative-ai-with-flutter)
+- [Dart mixins for everyone](https://www.appwriters.dev/blog/dart-mixins-for-everyone)
 - [Appwrite is now available as a one-click app on the Akamai cloud &lpar;Linode&rpar; marketplace](https://dev.to/appwrite/appwrite-is-now-available-as-a-one-click-app-on-the-akamai-cloud-linode-marketplace-5ajp)
-- [Asynchronous programming with streams in Dart and Flutter](https://appwriters.dev/blog/asynchronous-programming-with-streams-in-dart-and-flutter)
-- [Achiving effective separation of UI and business logic in Flutter](https://appwriters.dev/blog/achiving-effective-separation-of-ui-and-business-logic-in-flutter)
-- [Using the url_launcher Plugin in Flutter - A Comprehensive Guide](https://appwriters.dev/blog/using-the-url-launcher-plugin-in-flutter-a-comprehensive-guide)
-- [A Beginner&#39;s Guide to Persisting Data with Shared Preferences in Flutter](https://appwriters.dev/blog/a-beginners-guide-to-persisting-data-with-shared-preferences-in-flutter)
-- [A Beginner&#39;s Guide to the HTTP Package in Flutter](https://appwriters.dev/blog/a-beginners-guide-to-the-http-package-in-flutter)
-- [Diving Deeper into Asynchronous Programming with Futures in Flutter](https://appwriters.dev/blog/diving-deeper-int-asynchronous-programming-with-futures-in-flutter)
+- [Asynchronous programming with streams in Dart and Flutter](https://www.appwriters.dev/blog/asynchronous-programming-with-streams-in-dart-and-flutter)
+- [Achiving effective separation of UI and business logic in Flutter](https://www.appwriters.dev/blog/achiving-effective-separation-of-ui-and-business-logic-in-flutter)
+- [Using the url_launcher Plugin in Flutter - A Comprehensive Guide](https://www.appwriters.dev/blog/using-the-url-launcher-plugin-in-flutter-a-comprehensive-guide)
+- [A Beginner&#39;s Guide to Persisting Data with Shared Preferences in Flutter](https://www.appwriters.dev/blog/a-beginners-guide-to-persisting-data-with-shared-preferences-in-flutter)
 <!-- BLOG-POST-LIST:END -->
 
 
