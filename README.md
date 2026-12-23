@@ -40,6 +40,9 @@ I'm an **author**, **mentor**, **trainer**, and **tech consultant**. I'm current
 
 ## 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [We watched players race our oxen, then changed everything | Ox Rush 0.3.0 Devlog](https://www.youtube.com/watch?v=N6mzeSpmnGk)
+- [A cozy game where you build a village in Nepal](https://www.youtube.com/shorts/b10bGD6k9QA)
+- [Gaun | Build a village in Nepal &lpar;free browser game trailer&rpar;](https://www.youtube.com/watch?v=S-zWVvljVdw)
 - [Flutter - Interactive map from SVG](https://www.youtube.com/watch?v=RMN1e9NGNIE)
 - [[ 10 ] Authenticated routes - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=hiDDqbOVoHg)
 - [[ 09 ] Authentication state manager - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=NhGgCVC5XjY)
@@ -47,9 +50,6 @@ I'm an **author**, **mentor**, **trainer**, and **tech consultant**. I'm current
 - [[ 07 ] Creating account for your user - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=fuA9scGDaEs)
 - [[ 06 ] Routing - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=69HUy0mGIaU)
 - [[ 05 ] Setup state management - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=8k42p7HK8v0)
-- [[ 04 ] Dependency injection - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=oc73TnuEitg)
-- [[ 03 ] Integrating Flutter and Appwrite - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=3-ejU2yU-rQ)
-- [[ 02 ] Getting started with Flutter - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=EmCLluiaXyo)
 <!-- YOUTUBE:END -->
 
 ## 📕 Latest Blog Posts
