@@ -40,6 +40,7 @@ I'm an **author**, **mentor**, **trainer**, and **tech consultant**. I'm current
 
 ## 📺 Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [I put a bull, villagers and a tractor in my ox race &lpar;Godot&rpar;](https://www.youtube.com/shorts/OHaA3aKBBoA)
 - [15 seconds left. Three ox pairs. Who wins? | Ox Rush](https://www.youtube.com/shorts/61zlPmSBe1o)
 - [Thrown off the plough. Can you still win? | Ox Rush](https://www.youtube.com/shorts/j-efM2pcRzQ)
 - [We watched players race our oxen, then changed everything | Ox Rush 0.3.0 Devlog](https://www.youtube.com/watch?v=N6mzeSpmnGk)
@@ -49,7 +50,6 @@ I'm an **author**, **mentor**, **trainer**, and **tech consultant**. I'm current
 - [[ 10 ] Authenticated routes - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=hiDDqbOVoHg)
 - [[ 09 ] Authentication state manager - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=NhGgCVC5XjY)
 - [[ 08 ] Authenticate user - login - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=SjvL-hkn-UY)
-- [[ 07 ] Creating account for your user - Cross platform applications with Flutter and Appwrite 2024](https://www.youtube.com/watch?v=fuA9scGDaEs)
 <!-- YOUTUBE:END -->
 
 ## 📕 Latest Blog Posts
